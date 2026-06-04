@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { useEffect, useRef, useState } from "react"
 import { cn } from "@/lib/utils"
 import { GithubIcon } from "@/components/icons"
@@ -89,36 +90,38 @@ export default function Projects() {
               size="sm"
               className="group flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5"
             >
-              <div className={cn(
-                "relative flex h-40 items-center justify-center overflow-hidden bg-gradient-to-br",
-                gradients[index % gradients.length]
-              )}>
-                <div className="absolute inset-0 bg-black/10 transition-opacity group-hover:opacity-0" />
-                <div className="relative flex items-center gap-2 text-2xl font-bold text-white/90">
-                  {project.title.split(" ").map((word, i) => (
-                    <span key={i} className="drop-shadow-md">{word}</span>
-                  ))}
+              <Link href={`/projects/${project.id}`} className="flex flex-1 flex-col">
+                <div className={cn(
+                  "relative flex h-40 items-center justify-center overflow-hidden bg-gradient-to-br",
+                  gradients[index % gradients.length]
+                )}>
+                  <div className="absolute inset-0 bg-black/10 transition-opacity group-hover:opacity-0" />
+                  <div className="relative flex items-center gap-2 text-2xl font-bold text-white/90">
+                    {project.title.split(" ").map((word, i) => (
+                      <span key={i} className="drop-shadow-md">{word}</span>
+                    ))}
+                  </div>
                 </div>
-              </div>
-              <CardHeader>
-                <CardTitle>{project.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="flex-1">
-                <p className="text-sm text-muted-foreground">
-                  {project.description}
-                </p>
-                <div className="mt-4 flex flex-wrap gap-1.5">
-                  {project.stack.map((tech) => (
-                    <Badge
-                      key={tech}
-                      variant="outline"
-                      className={techColors[tech] ?? "bg-gray-100 text-gray-700 border-gray-200"}
-                    >
-                      {tech}
-                    </Badge>
-                  ))}
-                </div>
-              </CardContent>
+                <CardHeader>
+                  <CardTitle>{project.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="flex-1">
+                  <p className="text-sm text-muted-foreground">
+                    {project.description}
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {project.stack.map((tech) => (
+                      <Badge
+                        key={tech}
+                        variant="outline"
+                        className={techColors[tech] ?? "bg-gray-100 text-gray-700 border-gray-200"}
+                      >
+                        {tech}
+                      </Badge>
+                    ))}
+                  </div>
+                </CardContent>
+              </Link>
               <CardFooter className="gap-3">
                 <a href={project.links.github} target="_blank" rel="noopener noreferrer">
                   <Button variant="outline" size="sm" className="gap-1.5">

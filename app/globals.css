@@ -135,6 +135,11 @@
     scroll-margin-top: 5rem;
   }
 
+  a:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--ring);
+  }
+
   ::selection {
     background-color: var(--primary);
     color: var(--primary-foreground);
@@ -208,4 +213,19 @@
 
 @keyframes skill-fill {
   from { width: 0%; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes card-hover {
+  0% { transform: translateY(0); box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+  100% { transform: translateY(-4px); box-shadow: 0 12px 40px -8px rgba(99, 102, 241, 0.15); }
 }

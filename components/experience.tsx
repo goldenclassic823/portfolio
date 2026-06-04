@@ -42,7 +42,7 @@ export default function Experience() {
           <div className="space-y-12">
             {experiences.map((exp, index) => (
               <div
-                key={`${exp.company}-${exp.title}`}
+                key={exp.id}
                 className={cn(
                   "relative pl-14 md:w-1/2 md:pl-0",
                   index % 2 === 0

@@ -1,4 +1,5 @@
 export interface Experience {
+  id: string
   title: string
   company: string
   period: string
@@ -8,6 +9,7 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+    id: "software-engineer",
     title: "Software Engineer",
     company: "Tech Company",
     period: "2024 — Present",
@@ -19,6 +21,7 @@ export const experiences: Experience[] = [
     ],
   },
   {
+    id: "full-stack-developer",
     title: "Full-Stack Developer",
     company: "Digital Agency",
     period: "2022 — 2024",
@@ -30,6 +33,7 @@ export const experiences: Experience[] = [
     ],
   },
   {
+    id: "junior-developer",
     title: "Junior Developer",
     company: "Startup Co.",
     period: "2021 — 2022",

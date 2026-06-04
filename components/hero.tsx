@@ -72,13 +72,13 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-wrap justify-center gap-4">
-          <Link href="#projects">
+          <Link href="/projects">
             <Button size="lg" className="gap-2 shadow-lg shadow-primary/20">
               View Projects
               <ArrowRight className="size-4" />
             </Button>
           </Link>
-          <Link href="#contact">
+          <Link href="/contact">
             <Button variant="outline" size="lg">
               Get in Touch
             </Button>

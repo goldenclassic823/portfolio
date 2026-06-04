@@ -47,7 +47,7 @@ export default function RootLayout({
           <div className="noise-overlay" />
           <ScrollProgress />
           <Navbar />
-          <main className="min-h-screen">{children}</main>
+          <main className="min-h-screen animate-fade-in">{children}</main>
           <Footer />
           <BackToTop />
         </ThemeProvider>
