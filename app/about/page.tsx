@@ -49,7 +49,7 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="pt-24">
+    <div className="pt-16">
       <section className="px-6 py-32">
         <div className="mx-auto max-w-5xl">
           <Link
@@ -175,3 +175,4 @@ export default function AboutPage() {
     </div>
   )
 }
+

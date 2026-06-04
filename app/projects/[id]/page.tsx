@@ -78,7 +78,7 @@ export default async function ProjectDetail({ params }: Props) {
   const gradientIndex = projects.findIndex((p) => p.id === id) % gradients.length
 
   return (
-    <div className="pt-24">
+    <div className="pt-16">
       <section className="px-6 py-20">
         <div className="mx-auto max-w-4xl">
           <Link

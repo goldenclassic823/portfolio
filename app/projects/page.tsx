@@ -36,7 +36,7 @@ export const metadata = {
 
 export default function ProjectsPage() {
   return (
-    <div className="pt-24">
+    <div className="pt-16">
       <section className="px-6 py-32">
         <div className="mx-auto max-w-5xl">
           <div className="mb-14 text-center">
@@ -124,3 +124,4 @@ export default function ProjectsPage() {
     </div>
   )
 }
+
